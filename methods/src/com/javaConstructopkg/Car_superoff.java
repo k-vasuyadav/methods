@@ -6,11 +6,11 @@ public class Car_superoff {
 	int year;
 	
 	public Car_superoff(String brand) {
-		this(brand, "landcursuer");
+		this(brand, "landcursuer");//calling two-arg constructor;
 	}
 	public Car_superoff(String brand, String model) {
 		System.out.println("two arg constructor called:");
-		this(brand,model,2026);
+		this(brand,model,2026);//calling three constructor;
 
 	}
 	public Car_superoff(String brand, String model, int year) {
@@ -21,7 +21,7 @@ public class Car_superoff {
 	}
 	Car_superoff(){
 		System.out.println("one arg constructor caleed");
-		this("Toyato");
+		this("Toyato");//calling one-arg constructor;
 	}
 	public static void main(String[] args) {
 		Car_superoff cr=new Car_superoff();
@@ -41,7 +41,7 @@ class car extends Car_superoff{
 		this.year=year;
 	}
 	car(){
-		super("suzuki","swift",2025);
+		super("suzuki","swift",2025);//calling parent class with obj 2 
 	}
 	public static void main(String[] args) {
 		car c=new car("HONDA","CRETA",2026);
